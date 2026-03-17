@@ -3,7 +3,7 @@
 </div>
 
 
-<h1 align="center">Hi 👋, I'm claran  <img height="40" src="https://emoji.gg/assets/emoji/7333-parrotdance.gif"></h1>
+<h1 align="center">Hi 👋, I'm clara  <img height="40" src="https://emoji.gg/assets/emoji/7333-parrotdance.gif"></h1>
 <h3 align="center">A technical support i am student Python,c# -(and a beginner designer) developer from Mexico </h3>
 
 - 💻I am a 27-year-old student of Computer Systems Engineering.
