@@ -1,40 +1,113 @@
-div align="center">
-<img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
-</div>
 
-<h1 align="center">Hi 👋, I'm Clara <img height="40" src="https://emoji.gg/assets/emoji/7333-parrotdance.gif"></h1>
-<h3 align="center">IT Support and Software Development student from Mexico</h3>
+<h1 align="center">Hi 👋, I'm Clara Gutiérrez</h1>
 
-    💻 IT Support and Software Development student
-    🔭 Currently working as IT Support
-    🌱 Currently learning Python, C#, SQL and JavaScript
-    🎯 Goal: learn to code and become a professional developer
-    ⚡ I enjoy reading, listening to music and coding
+<h3 align="center">
+  IT Support Specialist | Help Desk | Service Desk N1
+</h3>
 
-<h3 align="center">Languages and Tools:</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=IT+Support+Specialist;Help+Desk+%7C+Service+Desk+N1;Windows+Server+%7C+Active+Directory;Networking+%7C+IT+Infrastructure&center=true&width=550&height=45&color=36BCF7&vCenter=true&size=20" />
+</p>
 
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
-<img width="12" />
-<img src="https://cdn.simpleicons.org/github/white" height="40" alt="github logo" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo" />
-<img width="12" />
-<img src="https://cdn.simpleicons.org/cisco" height="40" alt="cisco logo" />
-<img width="12" />
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" height="30" alt="cisco packet tracer logo" />
-</div>
+---
+
+### 👩‍💻 About Me
+
+I'm an IT Support professional from Mexico with hands-on experience in Help Desk operations, troubleshooting, user administration, and IT infrastructure.
+
+I have experience supporting Windows environments, managing users and permissions in Active Directory, troubleshooting network connectivity, and providing technical assistance to end users.
+
+I'm continuously developing my technical skills through hands-on projects, technical training, and practical exercises.
+
+- 💻 Experience in Help Desk and IT Support.
+- 🖥️ Windows, Windows Server & Active Directory.
+- 🌐 Networking, VPN and connectivity troubleshooting.
+- 🔐 IT security, BitLocker and access management.
+- 🐧 Exploring Linux and Bash commands.
+- 🚀 Currently strengthening my skills to grow into an IT Support L2 role.
+- 📚 Generation México Bootcamp graduate.
+
+---
+
+### 🛠️ Technical Skills
+
+**IT Support & Infrastructure**
+- Help Desk / Service Desk
+- Windows 10 / 11
+- Windows Server
+- Active Directory
+- User and Group Management
+- Microsoft Outlook / Exchange
+- VMware
+
+**Networking & Security**
+- TCP/IP, DHCP, DNS
+- VPN GlobalProtect
+- pfSense Firewall
+- Network Troubleshooting
+- BitLocker
+- Cisco Packet Tracer
+- Hikvision CCTV Systems
+
+**Operating Systems & Tools**
+- Linux Mint
+- Bash
+- PowerShell
+- Git & GitHub
+- Visual Studio Code
+
+**Programming & Databases**
+- Python
+- C#
+- JavaScript
+- HTML5
+- SQL / MySQL
+
+---
+
+### ⚙️ Tools & Technologies
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="40" alt="Windows"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C Sharp"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code"/>
+</p>
+
+---
+
+### 📂 Projects & Learning
+
+Here I share my technical exercises, documentation, troubleshooting procedures, and hands-on projects related to:
+
+- IT Support and Help Desk.
+- Windows administration and Active Directory.
+- Networking and connectivity.
+- Linux and Bash.
+- IT security best practices.
+- Technical documentation and troubleshooting.
+
+---
+
+### 🎯 Professional Goal
+
+My goal is to continue growing in IT infrastructure and technical support, strengthen my troubleshooting and system administration skills, and advance toward an IT Support L2 position.
+
+---
+
+### 📫 Connect with Me
+
+<p align="left">
+  <a href="https://github.com/auroritaguti234-eng">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+
+
+
