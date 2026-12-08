@@ -83,8 +83,7 @@ Me apasiona la tecnología, la resolución de problemas y el aprendizaje continu
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="Git"/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="50" alt="GitHub"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <<img src="https://cdn.simpleicons.org/github/FFFFFF" height="50" alt="GitHub"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50" alt="Visual Studio Code"/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/cisco/049FD9" height="50" alt="Cisco"/>
