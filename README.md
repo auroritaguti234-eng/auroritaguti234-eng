@@ -1,4 +1,4 @@
-<div align="center">
+div align="center">
 <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
 </div>
 
@@ -26,7 +26,7 @@
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
 <img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo" />
+<img src="https://cdn.simpleicons.org/github/white" height="40" alt="github logo" />
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" />
 <img width="12" />
@@ -36,5 +36,5 @@
 <img width="12" />
 <img src="https://cdn.simpleicons.org/cisco" height="40" alt="cisco logo" />
 <img width="12" />
-<img src="https://cdn.simpleicons.org/ciscopackettracer" height="40" alt="cisco packet tracer logo" />
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" height="30" alt="cisco packet tracer logo" />
 </div>
